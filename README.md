@@ -189,7 +189,7 @@ The application is deployed using **Streamlit Community Cloud**, allowing seamle
 4. Deploy `app.py` as the entry point.
 
 **Live Application:**  
-🔗 App URL: (Will be added after Deployment)
+🔗 App URL: https://level1studentperformancepredictor-m2wfrbrej9jhxmuutaufe3.streamlit.app/
 
 ---
 
